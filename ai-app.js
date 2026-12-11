@@ -21,6 +21,7 @@
       { label: '最近一次比赛', q: '最近一次比赛表现怎么样？过程上做得好的和要改进的各说两点。' },
       { label: '给孩子的鼓励', q: '用孩子能听懂的话写 3 句具体的鼓励，基于他真实做到的事。' }
     ],
-    context: ctx
+    context: ctx,
+    handle: function () { try { if (!DB.tournaments.length) return Promise.resolve('还没有比赛记录。先在首页新建一个比赛、填几轮，我再来写总结。'); } catch (e) {} return null; }
   };
 })();
