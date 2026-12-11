@@ -295,3 +295,7 @@ made a verified fix look missing.
 
 Verified on real Chrome at 320 / 390 / 430 px: no horizontal scroll, no
 overflowing elements, bottom nav intact.
+
+## AI 成长小结
+
+右下角 ✨ AI：根据最近的比赛记录写阶段总结、点评最近一次比赛、写给孩子的鼓励。不分析具体着法；不发对手姓名。只有点 AI 时才会把记录摘要发给 AI（经 Cloudflare Worker 转到 NVIDIA），网页里没有任何 API 钥匙。
